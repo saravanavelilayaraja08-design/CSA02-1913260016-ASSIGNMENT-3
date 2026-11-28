@@ -1,10 +1,10 @@
-# CSA02-1914260115-ASSIGNMENT-3
+# CSA02-1913260016-ASSIGNMENT-3
 C Programming Assignment 3 – CO3
 # CSA02 – C Programming Assignment 3
 
 ## Student Details
-- **Student Name:** Yukesh Babu V
-- **Register Number:** 1914260115
+- **Student Name:** saravanavel i
+- **Register Number:** 1913260016
 - **Course Code:** CSA02
 - **Course Name:** C Programming
 - **Course Outcome:** CO3
